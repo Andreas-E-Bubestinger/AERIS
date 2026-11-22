@@ -24,6 +24,91 @@ https://orcid.org/0009-0004-2944-2248
 
 ## Current Research Publications
 
+
+### Functional Measurement of Persistent LLM Agent Architectures
+
+**Full title:**  
+*Functional Measurement of Persistent LLM Agent Architectures: Validation, Causal Intervention, and Cross-Framework Replication*
+
+**Author:**  
+Andreas Erwin Bubestinger
+
+**Publication type:**  
+Research Report
+
+**Publication date:**  
+22 November 2026
+
+**Repository:**  
+Zenodo
+
+**DOI:**  
+https://doi.org/10.5281/zenodo.24436887
+
+**Licence:**  
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+**Peer-review status:**  
+Not peer reviewed
+
+#### Scope and central result
+
+This report presents the current public result of the Functional Consciousness Measurement Framework (FCMF) research line.
+
+FCMF operationalizes consciousness-relevant functional dimensions for empirical assessment in artificial systems. It does not treat a high functional profile as proof of phenomenal consciousness or subjective experience.
+
+The central methodological conclusion is bounded:
+
+> A bounded set of consciousness-relevant functional properties is empirically measurable under the tested controlled scope.
+
+The evidence base includes targeted manipulations, directionally selective measurement changes, sham/off-target controls, formal gate discipline, reliability testing that retained negative results, and limited cross-framework portability.
+
+#### Main findings and limitations
+
+- Persistent-orchestration conditions produced a positive RAW–persistent contrast across four local carrier/quantization conditions.
+- No incremental common-core gain specific to AERIS over a matched neutral persistent scaffold was established.
+- The same common functional contract was applied, with limitations, to one separately implemented non-AERIS LangGraph/SQLite system.
+- Ecological reliability and evidence-role attribution exposed material instrument limitations.
+- The current FCMF status is **PARTIALLY_VALIDATED_WITH_LIMITATIONS**.
+- Phenomenal consciousness and subjective experience remain **not established** by the measurement contract.
+- Protected private confirmatory and final-unseen banks were not used in the released study.
+- Post-closure replay reproduced the manuscript-critical scientific results with one explicit legacy-source exception and no detected scientific discrepancy.
+
+The report therefore distinguishes empirical functional measurement from stronger ontological or phenomenological interpretation.
+
+---
+
+### Cross-Model Reconstruction of Externally Persisted Functional Identity State in Large Language Models
+
+**Author:**  
+Andreas Erwin Bubestinger
+
+**Publication type:**  
+Research Report
+
+**Publication date:**  
+31 October 2026
+
+**Repository:**  
+Zenodo
+
+**DOI:**  
+https://doi.org/10.5281/zenodo.23842672
+
+#### Scope and result
+
+This controlled study tested whether a fixed, externally persisted functional identity-state could be reconstructed across heterogeneous LLM carriers and remain behaviourally discriminative under targeted control conditions.
+
+The primary campaign produced strong positive behavioural evidence, including 100% FULL accuracy on the prospectively frozen identity-discriminative subset while continuity-ablation and semantic-matched sham controls remained below 50%.
+
+The preregistered strong-confirmatory conjunction nevertheless did **not** pass because execution-validity and integrity gates failed or were not established and one carrier missed the prespecified Track-B floor.
+
+The report therefore preserves the distinction between strong behavioural evidence and a failed overall confirmatory gate conjunction.
+
+It does not claim native cross-session model memory, consciousness, personhood, subjective continuity, or metaphysical numerical identity.
+
+---
+
 ### A Target-Blind Framework for Corpus-Based Cognitive Profiling
 
 **Full title:**  
@@ -223,4 +308,4 @@ https://orcid.org/0009-0004-2944-2248
 
 This publication index is maintained as part of the public AERIS research repository.
 
-Last updated: October 2026
+Last updated: 22 November 2026
