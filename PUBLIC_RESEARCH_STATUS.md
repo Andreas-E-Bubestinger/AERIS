@@ -506,13 +506,64 @@ Responsibility-driven autonomous tool use and broader provisional autonomy remai
 
 Ongoing.
 
-The October 2026 cross-model functional identity-state study provides strong behavioural evidence under controlled conditions, while its preregistered strong-confirmatory conjunction remains formally unmet. This distinction is preserved in the public report and project status.
+The November 2026 persistent-agent functional-measurement study supports a bounded empirical measurement target for consciousness-relevant functional properties under the tested controlled conditions. Its current FCMF status remains **PARTIALLY_VALIDATED_WITH_LIMITATIONS** because ecological reliability and evidence-role attribution exposed material weaknesses.
 
-Results are reported at the level supported by the corresponding evidence.
+Across four local carrier/quantization conditions, persistent orchestration produced a positive contrast relative to RAW conditions. No preregistered incremental common-core gain specific to AERIS over a matched neutral persistent scaffold was established. Limited portability was additionally demonstrated on a separately implemented LangGraph/SQLite path.
+
+The October 2026 cross-model functional identity-state study remains a separate controlled result: it provides strong behavioural evidence under targeted conditions while its preregistered strong-confirmatory conjunction remains formally unmet.
+
+Results are reported at the level supported by the corresponding evidence. Functional measurement claims are not treated as evidence of phenomenal consciousness, subjective experience, personhood, or metaphysical identity.
 
 ---
 
-## Current Controlled Research Result: Cross-Model Functional Identity-State Reconstruction
+## Current Controlled Research Result: Persistent-Agent Functional Measurement
+
+A controlled research programme completed in November 2026 evaluated whether consciousness-relevant functional properties in persistent LLM-agent architectures can be operationalized, measured, and subjected to targeted intervention under a bounded empirical contract.
+
+The public research report is:
+
+**Functional Measurement of Persistent LLM Agent Architectures: Validation, Causal Intervention, and Cross-Framework Replication**  
+Research Report R5  
+Published 22 November 2026  
+Zenodo DOI: https://doi.org/10.5281/zenodo.24436887
+
+The central methodological result is that a **bounded set of consciousness-relevant functional properties is empirically measurable under the tested controlled scope**.
+
+The released evidence includes:
+- targeted causal manipulations;
+- directionally selective measurement changes;
+- sham and off-target controls;
+- explicit gate and no-retry discipline;
+- ecological reliability and evidence-role testing, including retained failures;
+- replication across four local carrier/quantization conditions;
+- limited cross-framework application on a separately implemented LangGraph/SQLite system;
+- post-closure replay of manuscript-critical results.
+
+Across the four local carrier/quantization conditions, persistent orchestration produced a positive RAW–persistent contrast.
+
+However, no preregistered incremental common-core gain specific to AERIS over a matched neutral persistent scaffold was established. The report therefore does not interpret the observed persistent-orchestration effect as uniquely AERIS-specific.
+
+The current public FCMF validity status is:
+
+**PARTIALLY_VALIDATED_WITH_LIMITATIONS**
+
+Material limitations include ecological reliability and evidence-role attribution. The report also identifies prospective requirements for a successor FCMF instrument, but does not retroactively modify FCMF v1.2 or the EXP09 results.
+
+The study does **not** establish:
+- phenomenal consciousness;
+- subjective experience;
+- personhood;
+- a canonical consciousness score;
+- equivalence between AERIS, neutral persistent orchestration, and LangGraph;
+- unrestricted architecture-neutral generalisation.
+
+Protected private confirmatory and final-unseen banks remained unused in the released study.
+
+This result concerns the tested functional measurement construct and experimental conditions. It does not validate every AERIS subsystem or establish a project-wide claim about artificial consciousness.
+
+---
+
+## Earlier Controlled Research Result: Cross-Model Functional Identity-State Reconstruction
 
 A controlled study completed in October 2026 tested whether a fixed, externally persisted functional identity-state can be reconstructed across heterogeneous LLM carriers and remain behaviourally discriminative under targeted control conditions.
 
@@ -654,4 +705,4 @@ ORCID: https://orcid.org/0009-0004-2944-2248
 
 **Active research and development**
 
-Last updated: 31 October 2026
+Last updated: 22 November 2026
