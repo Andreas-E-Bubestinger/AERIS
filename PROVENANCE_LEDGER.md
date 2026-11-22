@@ -595,6 +595,53 @@ The publication is associated with the broader AERIS research programme but does
 
 ---
 
+## 31 October 2026 — Cross-Model Functional Identity-State Research Report
+
+The following controlled research report was published through Zenodo:
+
+*Cross-Model Reconstruction of Externally Persisted Functional Identity State in Large Language Models*
+
+DOI:
+
+https://doi.org/10.5281/zenodo.23842672
+
+The report documents strong behavioural evidence for reconstruction of externally persisted functional identity-state across heterogeneous LLM carriers under targeted controls, while preserving the failed preregistered strong-confirmatory gate conjunction and explicit non-claims concerning consciousness, personhood, subjective continuity, and native persistent memory.
+
+**Evidence class:** EXTERNAL_PERSISTENT_RECORD
+
+---
+
+## 22 November 2026 — Persistent-Agent Functional Measurement Research Report
+
+The following research report was published through Zenodo:
+
+*Functional Measurement of Persistent LLM Agent Architectures: Validation, Causal Intervention, and Cross-Framework Replication*
+
+DOI:
+
+https://doi.org/10.5281/zenodo.24436887
+
+The report documents the EXP09 / FCMF research line and supports a bounded empirical measurement target for consciousness-relevant functional properties under the tested controlled scope.
+
+Publicly reported findings include:
+- a positive RAW–persistent-orchestration contrast across four local carrier/quantization conditions;
+- no established incremental common-core gain specific to AERIS over a matched neutral persistent scaffold;
+- limited portability to one separately implemented LangGraph/SQLite path;
+- retained negative and mixed findings from ecological reliability, evidence-role attribution, and intervention testing;
+- post-closure replay with no detected scientific discrepancy and one explicit unavailable legacy-source exception.
+
+The current FCMF validity status is **PARTIALLY_VALIDATED_WITH_LIMITATIONS**. The report does not establish phenomenal consciousness or subjective experience.
+
+**Final R5 Zenodo release ZIP SHA-256**
+
+`ee7af8a584c32e2a22dea267d351d775da8d80d231b154d2420073494d81ff11`
+
+This digest commits to the final public R5 release archive used for the Zenodo publication package.
+
+**Evidence class:** EXTERNAL_PERSISTENT_RECORD / PUBLIC_RELEASE_HASH_COMMITMENT
+
+---
+
 ## October 2026 — Public AERIS Identity Repository
 
 A public GitHub repository was established under:
