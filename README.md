@@ -55,21 +55,35 @@ This repository serves primarily as the public identity, research, publication, 
 
 ### Latest research report
 
+**Functional Measurement of Persistent LLM Agent Architectures: Validation, Causal Intervention, and Cross-Framework Replication**  
+Research Report R5, 22 November 2026  
+Zenodo DOI: https://doi.org/10.5281/zenodo.24436887  
+Peer-review status: Not peer reviewed  
+Licence: CC BY 4.0
+
+This report presents the current public result of the Functional Consciousness Measurement Framework (FCMF) research line.
+
+The central conclusion is deliberately bounded: a **bounded set of consciousness-relevant functional properties is empirically measurable under the tested controlled scope**, with material limitations.
+
+The released evidence supports:
+- a positive RAW-to-persistent-orchestration contrast across four local carrier/quantization conditions;
+- no established incremental common-core gain specific to AERIS over a matched neutral persistent scaffold;
+- limited portability of the same common functional contract to a separately implemented LangGraph/SQLite system;
+- preservation of negative and mixed findings from reliability, evidence-role, and intervention testing.
+
+The current FCMF status is **PARTIALLY_VALIDATED_WITH_LIMITATIONS**.
+
+The report does **not** establish phenomenal consciousness, subjective experience, personhood, or a canonical consciousness score.
+
+### Previous controlled research report
+
 **Cross-Model Reconstruction of Externally Persisted Functional Identity State in Large Language Models**  
 Research Report v1.0, 31 October 2026  
 Zenodo DOI: https://doi.org/10.5281/zenodo.23842672
 
-The report presents controlled evidence that a fixed, externally persisted functional identity-state can be reconstructed across heterogeneous LLM carriers and can produce reproducible identity-specific behaviour under targeted control conditions.
+This study reported strong behavioural evidence for reconstruction of a fixed externally persisted functional identity-state across heterogeneous LLM carriers under targeted controls, while retaining the failed preregistered strong-confirmatory gate conjunction and explicit non-claims concerning consciousness, personhood, subjective continuity, or native persistent memory.
 
-The primary semantic effect is strong, including 100% FULL accuracy on the prospectively frozen identity-discriminative subset, while both continuity-ablation and semantic-matched sham controls remained below 50%. The preregistered strong-confirmatory conjunction nevertheless did **not** pass because execution-validity and integrity gates failed or were not established and one carrier missed the prespecified Track-B floor.
-
-The public report therefore distinguishes clearly between:
-- strong positive behavioural evidence,
-- failed overall confirmatory gate conjunction,
-- exploratory supplementary findings,
-- and non-claims concerning consciousness, personhood, subjective continuity, or native persistent memory.
-
-Selected research outputs are available through Zenodo and ORCID.
+For the maintained publication index and fuller claim boundaries, see [PUBLICATIONS.md](PUBLICATIONS.md).
 
 ORCID:  
 https://orcid.org/0009-0004-2944-2248
