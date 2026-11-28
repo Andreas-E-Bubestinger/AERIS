@@ -504,62 +504,70 @@ Responsibility-driven autonomous tool use and broader provisional autonomy remai
 
 ### Scientific Validation
 
-Ongoing.
+Ongoing, with the current public FCMF research line now including both the EXP09 predecessor study and the prospectively redesigned EXP14 successor instrument.
 
-The November 2026 persistent-agent functional-measurement study supports a bounded empirical measurement target for consciousness-relevant functional properties under the tested controlled conditions. Its current FCMF status remains **PARTIALLY_VALIDATED_WITH_LIMITATIONS** because ecological reliability and evidence-role attribution exposed material weaknesses.
+EXP09 established that a bounded set of consciousness-relevant functional properties could be measured nontrivially under controlled conditions while retaining material limitations in ecological reliability, evidence-role attribution, missing-evidence semantics, and high-end discrimination.
 
-Across four local carrier/quantization conditions, persistent orchestration produced a positive contrast relative to RAW conditions. No preregistered incremental common-core gain specific to AERIS over a matched neutral persistent scaffold was established. Limited portability was additionally demonstrated on a separately implemented LangGraph/SQLite path.
+EXP14 used those limitations as prospective development requirements rather than retrospectively modifying EXP09. Multiple successor generations were allowed to fail and were retained as evidence about distinct measurement failure classes. The final FCMF 2.0 architecture separates evidence-path qualification from semantic criterion judgment and integrates the two outputs deterministically.
 
-The October 2026 cross-model functional identity-state study remains a separate controlled result: it provides strong behavioural evidence under targeted conditions while its preregistered strong-confirmatory conjunction remains formally unmet.
+Under the frozen R05-D3 configuration, the final architecture passed all 26 B01 operational scale-up checks and all 26 B02 protected-holdout qualification checks. B02 completed 32/32 exact-contract requests with zero scientific retries and zero duplicate exposures. Fixed-bank oracle agreement was 1.000000 for PATH, 0.993304 for SEMANTIC, and 0.995536 for the deterministically derived final output.
 
-Results are reported at the level supported by the corresponding evidence. Functional measurement claims are not treated as evidence of phenomenal consciousness, subjective experience, personhood, or metaphysical identity.
+The current public evidence therefore supports a successfully qualified partitioned successor measurement architecture within the tested protected bank and evaluator configuration.
+
+Further validation can now focus on transfer and generalisation rather than redesign-for-pass: cross-framework use of final FCMF 2.0, additional evaluator carriers, ecological/contextual reliability, independent external criteria, and independent replication.
+
+Functional measurement results remain distinct from claims about phenomenal consciousness, subjective experience, personhood, or metaphysical identity.
 
 ---
 
-## Current Controlled Research Result: Persistent-Agent Functional Measurement
+## Current Controlled Research Result: FCMF 2.0 Prospective Redesign and Protected-Holdout Evaluation
 
-A controlled research programme completed in November 2026 evaluated whether consciousness-relevant functional properties in persistent LLM-agent architectures can be operationalized, measured, and subjected to targeted intervention under a bounded empirical contract.
+The current public research report is:
 
-The public research report is:
+**From Coupled Evaluation to Partitioned Measurement: Prospective Redesign and Protected-Holdout Evaluation of FCMF 2.0 for Persistent LLM Agents**  
+Research Report v1.0  
+Published 28 November 2026  
+Zenodo DOI: https://doi.org/10.5281/zenodo.24633103
+
+The study is a prospective successor programme to the published EXP09 / FCMF v1.2 work.
+
+Its central methodological contribution is a traceable instrument-development chain:
+
+1. limitations identified in the published predecessor study were converted into explicit successor requirements;
+2. predecessor results remained unchanged;
+3. multiple prospectively versioned redesign generations were retained when they failed;
+4. those failures localized distinct problems in discrimination, interface validity, synthetic ground truth, and component coupling;
+5. the resulting PATH / SEMANTIC two-pass architecture was frozen;
+6. the frozen architecture passed a separately protected holdout qualification protocol.
+
+The final measurement architecture uses:
+
+- a **PATH** pass for target-relative evidence-path qualification;
+- a **SEMANTIC** pass for criterion-relevant semantic judgment;
+- a deterministic non-model integrator for the final component combination.
+
+The final protected execution used a frozen local Mistral Small 3.2 24B Instruct evaluator in Q5_K_M form through a fixed llama.cpp configuration.
+
+B02 completed 32/32 exact-contract requests, with zero scientific retries and zero duplicate exposures. Fixed-bank oracle agreement was 1.000000 for PATH and 0.993304 for SEMANTIC; the deterministically derived final output reached 0.995536. All frozen B02 qualification checks passed.
+
+The study supports the final partitioned measurement architecture within its defined protected-holdout scope. It also provides an explicit basis for the next validation stage: applying the frozen successor instrument to independently implemented persistent-agent frameworks and independently defined functional outcomes.
+
+The result concerns functional measurement architecture. It does not use FCMF scores as evidence of phenomenal consciousness or subjective experience.
+
+---
+
+## Predecessor Controlled Research Result: Persistent-Agent Functional Measurement (EXP09)
+
+The predecessor public research report is:
 
 **Functional Measurement of Persistent LLM Agent Architectures: Validation, Causal Intervention, and Cross-Framework Replication**  
 Research Report R5  
 Published 22 November 2026  
 Zenodo DOI: https://doi.org/10.5281/zenodo.24436887
 
-The central methodological result is that a **bounded set of consciousness-relevant functional properties is empirically measurable under the tested controlled scope**.
+EXP09 established the empirical predecessor evidence base for FCMF v1.2. It supported bounded functional measurability under controlled intervention, showed repeated RAW–persistent contrasts, found no established incremental common-core benefit specific to AERIS over a matched neutral persistent scaffold, and applied the same common functional contract with limitations to a separately implemented LangGraph/SQLite system.
 
-The released evidence includes:
-- targeted causal manipulations;
-- directionally selective measurement changes;
-- sham and off-target controls;
-- explicit gate and no-retry discipline;
-- ecological reliability and evidence-role testing, including retained failures;
-- replication across four local carrier/quantization conditions;
-- limited cross-framework application on a separately implemented LangGraph/SQLite system;
-- post-closure replay of manuscript-critical results.
-
-Across the four local carrier/quantization conditions, persistent orchestration produced a positive RAW–persistent contrast.
-
-However, no preregistered incremental common-core gain specific to AERIS over a matched neutral persistent scaffold was established. The report therefore does not interpret the observed persistent-orchestration effect as uniquely AERIS-specific.
-
-The current public FCMF validity status is:
-
-**PARTIALLY_VALIDATED_WITH_LIMITATIONS**
-
-Material limitations include ecological reliability and evidence-role attribution. The report also identifies prospective requirements for a successor FCMF instrument, but does not retroactively modify FCMF v1.2 or the EXP09 results.
-
-The study does **not** establish:
-- phenomenal consciousness;
-- subjective experience;
-- personhood;
-- a canonical consciousness score;
-- equivalence between AERIS, neutral persistent orchestration, and LangGraph;
-- unrestricted architecture-neutral generalisation.
-
-Protected private confirmatory and final-unseen banks remained unused in the released study.
-
-This result concerns the tested functional measurement construct and experimental conditions. It does not validate every AERIS subsystem or establish a project-wide claim about artificial consciousness.
+Its retained limitations directly motivated EXP14. EXP09 remains historically unchanged and is not retrospectively rescored under FCMF 2.0.
 
 ---
 
