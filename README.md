@@ -55,27 +55,37 @@ This repository serves primarily as the public identity, research, publication, 
 
 ### Latest research report
 
+**From Coupled Evaluation to Partitioned Measurement: Prospective Redesign and Protected-Holdout Evaluation of FCMF 2.0 for Persistent LLM Agents**  
+Research Report v1.0, 28 November 2026  
+Zenodo DOI: https://doi.org/10.5281/zenodo.24633103  
+Peer-review status: Not peer reviewed  
+Licence: CC BY 4.0
+
+This report presents the current public result of the FCMF 2.0 successor-instrument research line.
+
+EXP14 translated limitations identified in the published FCMF v1.2 / EXP09 study into explicit prospective requirements while preserving the predecessor evidence unchanged. Multiple redesign generations were retained when they failed, allowing distinct failure classes—including ceiling compression, interface failure, ground-truth defects, and coupled-component degradation—to be localized before the final architecture was selected.
+
+The resulting **PARTITIONED_TWO_PASS_COMPONENT_MEASUREMENT** architecture separates evidence-path qualification (PATH) from semantic criterion judgment (SEMANTIC) and combines both outputs through a deterministic non-model integrator.
+
+Under the frozen R05-D3 configuration, B01 passed all 26 operational scale-up checks. A separately protected B02 holdout completed 32/32 exact-contract requests with zero scientific retries and zero duplicate exposures. Fixed-bank oracle agreement was 1.000000 for PATH, 0.993304 for SEMANTIC, and 0.995536 for the deterministically derived final output.
+
+The main scientific contribution is the traceable instrument-development chain from empirically observed predecessor limitations, through preserved failed redesigns and failure localization, to a prospectively frozen successor architecture that passed its protected-holdout qualification protocol.
+
+The result supports the partitioned measurement architecture within the tested protected bank and evaluator configuration. Broader cross-framework, cross-carrier, ecological, and external-criterion validation remain future evidence layers. FCMF remains a functional measurement framework and does not infer phenomenal consciousness or subjective experience from these measurements.
+
+### Predecessor functional-measurement report
+
 **Functional Measurement of Persistent LLM Agent Architectures: Validation, Causal Intervention, and Cross-Framework Replication**  
 Research Report R5, 22 November 2026  
 Zenodo DOI: https://doi.org/10.5281/zenodo.24436887  
 Peer-review status: Not peer reviewed  
 Licence: CC BY 4.0
 
-This report presents the current public result of the Functional Consciousness Measurement Framework (FCMF) research line.
+EXP09 established the predecessor FCMF v1.2 evidence base. It supported bounded empirical measurement of consciousness-relevant functional properties under controlled conditions, showed a repeated RAW-to-persistent-orchestration contrast, found no established incremental common-core gain specific to AERIS over a matched neutral persistent scaffold, and demonstrated limited portability of the common functional contract to a separately implemented LangGraph/SQLite system.
 
-The central conclusion is deliberately bounded: a **bounded set of consciousness-relevant functional properties is empirically measurable under the tested controlled scope**, with material limitations.
+Its retained limitations—including ecological reliability, evidence-role attribution, missing-evidence semantics, and high-end ceiling compression—became prospective requirements for FCMF 2.0 rather than being retrospectively rewritten.
 
-The released evidence supports:
-- a positive RAW-to-persistent-orchestration contrast across four local carrier/quantization conditions;
-- no established incremental common-core gain specific to AERIS over a matched neutral persistent scaffold;
-- limited portability of the same common functional contract to a separately implemented LangGraph/SQLite system;
-- preservation of negative and mixed findings from reliability, evidence-role, and intervention testing.
-
-The current FCMF status is **PARTIALLY_VALIDATED_WITH_LIMITATIONS**.
-
-The report does **not** establish phenomenal consciousness, subjective experience, personhood, or a canonical consciousness score.
-
-### Previous controlled research report
+### Earlier controlled research report
 
 **Cross-Model Reconstruction of Externally Persisted Functional Identity State in Large Language Models**  
 Research Report v1.0, 31 October 2026  
