@@ -642,6 +642,47 @@ This digest commits to the final public R5 release archive used for the Zenodo p
 
 ---
 
+## 28 November 2026 — FCMF 2.0 Prospective Redesign and Protected-Holdout Evaluation
+
+The following successor research report was published through Zenodo:
+
+*From Coupled Evaluation to Partitioned Measurement: Prospective Redesign and Protected-Holdout Evaluation of FCMF 2.0 for Persistent LLM Agents*
+
+DOI:
+
+https://doi.org/10.5281/zenodo.24633103
+
+The report documents EXP14, the prospective FCMF 2.0 successor programme opened from limitations retained in the published EXP09 / FCMF v1.2 study.
+
+The programme preserved historical predecessor results, retained multiple failed redesign generations, localized distinct measurement failure classes, and selected a final partitioned two-pass component architecture in which evidence-path qualification and semantic criterion judgment are evaluated separately and combined deterministically.
+
+Under the frozen R05-D3 configuration:
+
+- B01 passed all 26 frozen operational scale-up checks;
+- B02 completed 32/32 exact-contract protected requests;
+- scientific retries: 0;
+- duplicate exposures: 0;
+- PATH fixed-bank oracle agreement: 1.000000;
+- SEMANTIC fixed-bank oracle agreement: 0.993304;
+- deterministically derived final agreement: 0.995536;
+- all 26 frozen B02 qualification checks passed.
+
+The public result supports the partitioned successor measurement architecture within the protected bank and evaluator configuration and establishes a documented basis for subsequent cross-framework and external-criterion testing.
+
+**Final public paper PDF SHA-256**
+
+`7e35e02e315d67d72b5876e005ceae54bda3771d6c290748e3cb6b315b3f5641`
+
+**Final public supplement ZIP SHA-256**
+
+`6e43c36a1d65dcfadc479284f2d0c64d123c526f47d9e7708a5e9ef21d805025`
+
+These digests commit to the final DOI-integrated public release files associated with Zenodo DOI 10.5281/zenodo.24633103.
+
+**Evidence class:** EXTERNAL_PERSISTENT_RECORD / PUBLIC_RELEASE_HASH_COMMITMENT
+
+---
+
 ## October 2026 — Public AERIS Identity Repository
 
 A public GitHub repository was established under:
