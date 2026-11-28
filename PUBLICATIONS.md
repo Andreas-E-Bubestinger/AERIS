@@ -25,6 +25,87 @@ https://orcid.org/0009-0004-2944-2248
 ## Current Research Publications
 
 
+### From Coupled Evaluation to Partitioned Measurement
+
+**Full title:**  
+*From Coupled Evaluation to Partitioned Measurement: Prospective Redesign and Protected-Holdout Evaluation of FCMF 2.0 for Persistent LLM Agents*
+
+**Author:**  
+Andreas Erwin Bubestinger
+
+**Publication type:**  
+Research Report
+
+**Publication date:**  
+28 November 2026
+
+**Repository:**  
+Zenodo
+
+**DOI:**  
+https://doi.org/10.5281/zenodo.24633103
+
+**Licence:**  
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+**Peer-review status:**  
+Not peer reviewed
+
+#### Scope and scientific contribution
+
+This report presents the prospective redesign and protected-holdout evaluation of FCMF 2.0, the successor measurement architecture developed from limitations identified in the published FCMF v1.2 / EXP09 study.
+
+The successor programme preserved the predecessor instrument and its historical results rather than retrospectively rescoring them. Multiple prospectively versioned redesign generations were retained when they failed. Those failures localized distinct measurement problems, including high-end ceiling compression, machine-readable interface failure, defective synthetic ground truth, and reduced component performance when evidence-path and semantic information were evaluated together.
+
+The final architecture, **PARTITIONED_TWO_PASS_COMPONENT_MEASUREMENT**, separates two model-facing judgments:
+
+- **PATH** — whether cited evidence is validly related to the measurement target;
+- **SEMANTIC** — whether the evidence content satisfies the functional criterion being measured.
+
+A deterministic non-model integrator combines the component outputs.
+
+This failure-preserving development chain is part of the scientific result: the final architecture is traceable to empirically observed measurement failure modes rather than being presented as an arbitrary prompt redesign.
+
+#### Protected-holdout result
+
+The final R05-D3 configuration used a frozen local Mistral Small 3.2 24B Instruct evaluator in Q5_K_M form through a fixed llama.cpp configuration.
+
+B01 calibration/scale-up passed all 26 frozen operational checks.
+
+A separately protected B02 holdout then completed:
+
+- 32/32 exact-contract requests;
+- 16/16 complete PATH + SEMANTIC pairs;
+- 0 scientific retries;
+- 0 duplicate exposures.
+
+Fixed-bank oracle agreement in B02 was:
+
+- PATH: **1.000000**;
+- SEMANTIC: **0.993304**;
+- deterministically derived final output: **0.995536**.
+
+All 26 frozen B02 qualification checks passed.
+
+#### Interpretation
+
+The result provides strong evidence for the partitioned measurement architecture within the frozen protected bank and evaluator configuration. Its scientific value lies both in the successful holdout qualification and in the documented longitudinal instrument-development chain from predecessor limitations through retained failed redesigns to the final architecture.
+
+The study is intentionally positioned as measurement-system development rather than as a benchmark leaderboard. Current evidence supports the tested component-measurement architecture and its failure localization under the frozen scope.
+
+Broader validation layers remain appropriate for future work, including:
+
+- cross-framework application of final FCMF 2.0;
+- additional evaluator carriers;
+- ecological/contextual reliability;
+- independently defined external criteria;
+- independent replication;
+- a prospectively powered v1.2-versus-v2 comparison if superiority is to be claimed.
+
+FCMF 2.0 measures explicitly defined functional properties. The report does not infer phenomenal consciousness or subjective experience from these measurements.
+
+---
+
 ### Functional Measurement of Persistent LLM Agent Architectures
 
 **Full title:**  
@@ -308,4 +389,4 @@ https://orcid.org/0009-0004-2944-2248
 
 This publication index is maintained as part of the public AERIS research repository.
 
-Last updated: 22 November 2026
+Last updated: 28 November 2026
