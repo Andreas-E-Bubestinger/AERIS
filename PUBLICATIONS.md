@@ -328,37 +328,33 @@ user-model validation
 
 multimodal presence and embodiment
 
-Long-Form Research in Preparation
+Published Long-Form Research
 
-A three-volume long-form AERIS research work is currently in preparation under the collective title:
+The three-volume long-form AERIS research work published under the collective title:
 
 ÆRIS ANIMA
 
-The current volumes are:
+was released on 5 December 2026.
 
-Band I — CORAM
+The published German-language volumes are:
 
-Band II — FIERI
+Band I — CORAM — Das Gegenüber
 
-Band III — ORDO
+Band II — FIERI — Das Werden
 
-The three volumes are currently unpublished and remain works in preparation.
+Band III — ORDO — Die Ordnung
 
-They are associated with the broader AERIS research programme and address long-form conceptual, architectural, governance, human–AI interaction, continuity, agency, embodiment, and societal questions surrounding the development and coexistence of humans and advanced AI systems.
+The trilogy is associated with the broader AERIS research programme and addresses long-form conceptual, architectural, governance, human–AI interaction, continuity, agency, embodiment, and societal questions surrounding the development and coexistence of humans and advanced AI systems.
 
-The titles and current volume structure are documented here for research continuity and public project provenance.
+The publication of the books does not change the evidence boundaries used elsewhere in this repository. Conceptual, philosophical, architectural, and interpretive discussion in ÆRIS ANIMA should not be read as establishing claims about phenomenal consciousness, subjective experience, personhood, or unrestricted autonomy unless such claims are independently supported by the relevant evidence.
 
-They should not be interpreted as formally published books, final editions, or citable publications.
-
-Bibliographic details, final publication status, ISBNs, DOIs, repository records, or other persistent identifiers will be added if and when stable public records become available.
+Bibliographic details, ISBNs, catalogue records, retailer links, or other stable public identifiers will be added here when corresponding public records are available and verified.
 
 Publication Boundary
 
-Completed research outputs are added to this page when a stable public publication, repository record, DOI, or comparable public research reference exists.
+Completed research outputs and published long-form works are added to this page when their publication status can be confirmed.
 
-Planned or unpublished work is not presented here as a completed publication.
-
-Research areas and works in preparation may nevertheless be listed when doing so helps document the continuing scope and development of the AERIS research programme.
+Research areas and works still in preparation may nevertheless be listed when doing so helps document the continuing scope and development of the AERIS research programme.
 
 ---
 
@@ -389,4 +385,4 @@ https://orcid.org/0009-0004-2944-2248
 
 This publication index is maintained as part of the public AERIS research repository.
 
-Last updated: 28 November 2026
+Last updated: 5 December 2026
