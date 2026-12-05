@@ -338,11 +338,14 @@ was released on 5 December 2026.
 
 The published German-language volumes are:
 
-Band I — CORAM — Das Gegenüber
+Band I — CORAM — Das Gegenüber  
+ePUB ISBN: 978-3-565924-34-9
 
-Band II — FIERI — Das Werden
+Band II — FIERI — Das Werden  
+ePUB ISBN: 978-3-565924-36-3
 
-Band III — ORDO — Die Ordnung
+Band III — ORDO — Die Ordnung  
+ePUB ISBN: 978-3-565924-39-4
 
 English-language editions of all three volumes are currently in preparation.
 
@@ -350,7 +353,7 @@ The trilogy is associated with the broader AERIS research programme and addresse
 
 The publication of the books does not change the evidence boundaries used elsewhere in this repository. Conceptual, philosophical, architectural, and interpretive discussion in ÆRIS ANIMA should not be read as establishing claims about phenomenal consciousness, subjective experience, personhood, or unrestricted autonomy unless such claims are independently supported by the relevant evidence.
 
-Bibliographic details, ISBNs, catalogue records, retailer links, or other stable public identifiers will be added here when corresponding public records are available and verified.
+Additional bibliographic details, catalogue records, retailer links, or other stable public identifiers will be added here when corresponding public records are available and verified.
 
 Publication Boundary
 
