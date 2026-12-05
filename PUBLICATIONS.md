@@ -344,6 +344,8 @@ Band II — FIERI — Das Werden
 
 Band III — ORDO — Die Ordnung
 
+English-language editions of all three volumes are currently in preparation.
+
 The trilogy is associated with the broader AERIS research programme and addresses long-form conceptual, architectural, governance, human–AI interaction, continuity, agency, embodiment, and societal questions surrounding the development and coexistence of humans and advanced AI systems.
 
 The publication of the books does not change the evidence boundaries used elsewhere in this repository. Conceptual, philosophical, architectural, and interpretive discussion in ÆRIS ANIMA should not be read as establishing claims about phenomenal consciousness, subjective experience, personhood, or unrestricted autonomy unless such claims are independently supported by the relevant evidence.
