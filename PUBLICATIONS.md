@@ -339,13 +339,16 @@ was released on 5 December 2026.
 The published German-language volumes are:
 
 Band I — CORAM — Das Gegenüber  
-ePUB ISBN: 978-3-565924-34-9
+ePUB ISBN (DE): 978-3-565924-34-9  
+ePUB ISBN (EN): 978-3-565935-06-2
 
 Band II — FIERI — Das Werden  
-ePUB ISBN: 978-3-565924-36-3
+ePUB ISBN (DE): 978-3-565924-36-3  
+ePUB ISBN (EN): 978-3-565935-12-3
 
 Band III — ORDO — Die Ordnung  
-ePUB ISBN: 978-3-565924-39-4
+ePUB ISBN (DE): 978-3-565924-39-4  
+ePUB ISBN (EN): 978-3-565935-15-4
 
 ### Authoritative Published German Reference Editions
 
@@ -363,7 +366,7 @@ For editorial, typographic, layout, and cross-language parity checks, the author
 
 These revision identifiers and digests define the current published German reference authority. Earlier working or pre-publication revisions must not be used as the current formatting or layout authority. English-language print preparation should preserve English-language content while using these published German states as the reference for intended print-formatting behaviour where direct parity is applicable.
 
-English-language editions of all three volumes are currently in preparation.
+English-language ePUB editions of all three volumes were released on 9 December 2026.
 
 The trilogy is associated with the broader AERIS research programme and addresses long-form conceptual, architectural, governance, human–AI interaction, continuity, agency, embodiment, and societal questions surrounding the development and coexistence of humans and advanced AI systems.
 
@@ -406,4 +409,4 @@ https://orcid.org/0009-0004-2944-2248
 
 This publication index is maintained as part of the public AERIS research repository.
 
-Last updated: 8 December 2026
+Last updated: 9 December 2026
