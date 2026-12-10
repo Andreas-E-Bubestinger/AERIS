@@ -12,6 +12,8 @@ At a high level, AERIS treats the underlying language model as a replaceable com
 
 The research focuses on whether such model-external system architecture can support controlled functional continuity, reproducible state reconstruction, evidence-aware operation, bounded agency, and responsible human–AI interaction across changing language models and runtime environments.
 
+AERIS investigates controlled bootstrapping and reconstruction, model-external memory and identity-relevant state, provenance-aware authority handling, hierarchical governance, bounded agency, and explicit conflict-resolution mechanisms.
+
 AERIS is not a foundation model, does not claim native persistent memory within the underlying language model, and is not identical to any individual seed, runtime artefact, model session, or implementation version.
 
 The project distinguishes architectural capability from empirical validation. Claims are therefore limited to what is supported by documented tests, controlled comparisons, reproducibility checks, versioned artefacts, provenance records, and explicit evidence boundaries.
