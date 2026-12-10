@@ -1,16 +1,22 @@
 # AERIS
 
-**AERIS (ÆRIS) — Independent AI Systems & Governance Research Project**
+**AERIS (ÆRIS) — Independent Research Architecture for Persistent, Model-Independent LLM-Agent Systems**
 
 **Architect and Researcher:** Andreas Erwin Bubestinger  
 **Location:** Austria  
 **Project lineage:** documented since 2025
 
-AERIS is an independent research and development project focused on artificial intelligence systems, governance, functional continuity, reproducibility, provenance, validation, agency, and responsible human–AI interaction.
+AERIS is an independent research and development project investigating persistent, model-independent LLM-agent systems with externally represented state, provenance, governance constraints, functional continuity, and empirical validation.
 
-At a high level, AERIS is an experimental model-external systems architecture: the underlying language model is treated as a replaceable carrier, while selected state, provenance, lineage, governance, continuity constraints, and validation boundaries are represented outside the base model. AERIS is therefore neither a foundation model nor identical to any single seed or runtime artefact.
+At a high level, AERIS treats the underlying language model as a replaceable computational carrier rather than as the sole locus of system continuity. Selected system context, provenance, lineage, governance constraints, and continuity-relevant information are represented outside the base model and can therefore be examined independently of any single model instance.
 
-The project investigates how such surrounding architecture can support persistent system context, controlled continuity, evidence-aware operation, governance boundaries, reproducible validation, and responsible interaction across changing AI models and runtime environments.
+The research focuses on whether such model-external system architecture can support controlled functional continuity, reproducible state reconstruction, evidence-aware operation, bounded agency, and responsible human–AI interaction across changing language models and runtime environments.
+
+AERIS is not a foundation model, does not claim native persistent memory within the underlying language model, and is not identical to any individual seed, runtime artefact, model session, or implementation version.
+
+The project distinguishes architectural capability from empirical validation. Claims are therefore limited to what is supported by documented tests, controlled comparisons, reproducibility checks, versioned artefacts, provenance records, and explicit evidence boundaries.
+
+The complete internal AERIS architecture, source code, module structure, operational parameters, routing logic, prompts, state operationalisation, and implementation-specific mechanisms are not disclosed in this public repository.
 
 ## Project Documentation
 
