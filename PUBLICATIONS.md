@@ -334,21 +334,49 @@ The three-volume long-form AERIS research work published under the collective ti
 
 ÆRIS ANIMA
 
-was released on 5 December 2026.
+is available in German and English as ePUB, Hardcover, and Softcover editions.
 
-The published German-language volumes are:
+The German-language ePUB editions were released on 5 December 2026.  
+The English-language ePUB editions were released on 9 December 2026.  
+All German- and English-language Hardcover and Softcover editions were released on 12 December 2026.
 
-Band I — CORAM — Das Gegenüber  
-ePUB ISBN (DE): 978-3-565924-34-9  
-ePUB ISBN (EN): 978-3-565935-06-2
+The complete publication matrix comprises **18 distinct ISBN-bearing editions**:
 
-Band II — FIERI — Das Werden  
-ePUB ISBN (DE): 978-3-565924-36-3  
-ePUB ISBN (EN): 978-3-565935-12-3
+### Band / Volume I — CORAM
 
-Band III — ORDO — Die Ordnung  
-ePUB ISBN (DE): 978-3-565924-39-4  
-ePUB ISBN (EN): 978-3-565935-15-4
+**German — Das Gegenüber**  
+ePUB ISBN: 978-3-565924-34-9  
+Hardcover ISBN: 978-3-565945-84-9  
+Softcover ISBN: 978-3-565946-34-1
+
+**English — The Other**  
+ePUB ISBN: 978-3-565935-06-2  
+Hardcover ISBN: 978-3-565945-94-8  
+Softcover ISBN: 978-3-565946-10-5
+
+### Band / Volume II — FIERI
+
+**German — Das Werden**  
+ePUB ISBN: 978-3-565924-36-3  
+Hardcover ISBN: 978-3-565945-88-7  
+Softcover ISBN: 978-3-565946-56-3
+
+**English — Becoming**  
+ePUB ISBN: 978-3-565935-12-3  
+Hardcover ISBN: 978-3-565945-96-2  
+Softcover ISBN: 978-3-565946-16-7
+
+### Band / Volume III — ORDO
+
+**German — Die Ordnung**  
+ePUB ISBN: 978-3-565924-39-4  
+Hardcover ISBN: 978-3-565945-90-0  
+Softcover ISBN: 978-3-565946-63-1
+
+**English — The Order**  
+ePUB ISBN: 978-3-565935-15-4  
+Hardcover ISBN: 978-3-565945-97-9  
+Softcover ISBN: 978-3-565946-23-5
 
 ### Authoritative Published German Reference Editions
 
@@ -409,4 +437,4 @@ https://orcid.org/0009-0004-2944-2248
 
 This publication index is maintained as part of the public AERIS research repository.
 
-Last updated: 9 December 2026
+Last updated: 12 December 2026
