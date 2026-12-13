@@ -380,19 +380,19 @@ Softcover ISBN: 978-3-565946-23-5
 
 ### Authoritative Published German Reference Editions
 
-For editorial, typographic, layout, and cross-language parity checks, the authoritative published German reference states are:
+For editorial, typographic, layout, and cross-language parity checks, the current authoritative German print reference states are:
 
-- **Band I — CORAM — Das Gegenüber:** revision **R100**
-  - published print PDF SHA-256: `80584226a65467f486f4ecfe17483ecb5192e89300d0631f40f6866a7f9a0dbf`
-  - corresponding print-source DOCX SHA-256: `6090d45b3fd3023a8a62d1fb7564bc978c8f61649434cef4f8cc4169fc17827d`
-- **Band II — FIERI — Das Werden:** revision **R100**
-  - published print PDF SHA-256: `e552a1429008a95f93443d27cad39429555b53fbc6d3ad5cd9f8af2e292ab50c`
-  - corresponding print-source DOCX SHA-256: `cdfb0616cbb084945332e2e07b04fabb1491357dc730d755cdff823facf7b4f6`
-- **Band III — ORDO — Die Ordnung:** revision **R90**
-  - published print PDF SHA-256: `c5ae0290055db1ef86f049c317a08975a7d463bb6124a8c526400ed0fbe4c657`
-  - corresponding print-source DOCX SHA-256: `50f0b874d785fafca7dd5e4064887b83a1758a3cfcc686f8f7688b9e1666b86f`
+- **Band I — CORAM — Das Gegenüber:** revision **R103**
+  - published print PDF SHA-256: `4a7838d2f7efa97a0bb970323fd16ad46d30104c7122be48de3c88956dd15024`
+  - corresponding print-source DOCX authority: **R103**
+- **Band II — FIERI — Das Werden:** revision **R102**
+  - published print PDF SHA-256: `160e5501d43fa3bf86afac9923fd159bab63a866e98e00238571ac243e096db0`
+  - corresponding print-source DOCX authority: **R102**
+- **Band III — ORDO — Die Ordnung:** revision **R92**
+  - published print PDF SHA-256: `a35c00f76ab15526a163811ed158184642315132525f5abce183c613b49def59`
+  - corresponding print-source DOCX authority: **R92**
 
-These revision identifiers and digests define the current published German reference authority. Earlier working or pre-publication revisions must not be used as the current formatting or layout authority. English-language print preparation should preserve English-language content while using these published German states as the reference for intended print-formatting behaviour where direct parity is applicable.
+These revision identifiers and verified published-PDF digests define the current German print reference authority. The corresponding DOCX print-source authorities use the same revision numbers; DOCX digests are not restated here unless independently reverified. Earlier working or pre-publication revisions must not be used as the current formatting or layout authority. English-language print preparation should preserve English-language content while using these published German states as the reference for intended print-formatting behaviour where direct parity is applicable.
 
 English-language ePUB editions of all three volumes were released on 9 December 2026.
 
@@ -437,4 +437,4 @@ https://orcid.org/0009-0004-2944-2248
 
 This publication index is maintained as part of the public AERIS research repository.
 
-Last updated: 12 December 2026
+Last updated: 13 December 2026
