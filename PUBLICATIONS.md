@@ -337,7 +337,7 @@ The three-volume long-form AERIS research work published under the collective ti
 is available in German and English as ePUB, Hardcover, and Softcover editions.
 
 The German-language ePUB editions were released on 5 December 2026.  
-The English-language ePUB editions were released on 9 December 2026.  
+The English-language ePUB editions of CORAM and FIERI were released on 9 December 2026. The current English-language ePUB edition of ORDO was released on 18 December 2026.  
 All German- and English-language Hardcover and Softcover editions were released on 12 December 2026.
 
 The complete publication matrix comprises **18 distinct ISBN-bearing editions**:
@@ -374,7 +374,7 @@ Hardcover ISBN: 978-3-565945-90-0
 Softcover ISBN: 978-3-565946-63-1
 
 **English — The Order**  
-ePUB ISBN: 978-3-565935-15-4  
+ePUB ISBN: 978-3-565959-18-1  
 Hardcover ISBN: 978-3-565945-97-9  
 Softcover ISBN: 978-3-565946-23-5
 
@@ -394,7 +394,7 @@ For editorial, typographic, layout, and cross-language parity checks, the curren
 
 These revision identifiers and verified published-PDF digests define the current German print reference authority. The corresponding DOCX print-source authorities use the same revision numbers; DOCX digests are not restated here unless independently reverified. Earlier working or pre-publication revisions must not be used as the current formatting or layout authority. English-language print preparation should preserve English-language content while using these published German states as the reference for intended print-formatting behaviour where direct parity is applicable.
 
-English-language ePUB editions of all three volumes were released on 9 December 2026.
+The English-language ePUB editions of CORAM and FIERI were released on 9 December 2026. The current English-language ePUB edition of ORDO was released on 18 December 2026.
 
 The trilogy is associated with the broader AERIS research programme and addresses long-form conceptual, architectural, governance, human–AI interaction, continuity, agency, embodiment, and societal questions surrounding the development and coexistence of humans and advanced AI systems.
 
@@ -437,4 +437,4 @@ https://orcid.org/0009-0004-2944-2248
 
 This publication index is maintained as part of the public AERIS research repository.
 
-Last updated: 13 December 2026
+Last updated: 18 December 2026
